@@ -95,5 +95,5 @@ export const COPY = {
     REJECT: "Reject",
     DONE: { approve: "Approved.", reject: "Rejected." },
   },
-  MENU: { OBJECTS: "Objects", APPROVALS: "Approvals", SIGNED_IN_AS: "Signed in as", SERVER: "Server" },
+  MENU: { OBJECTS: "Objects", APPROVALS: "Approvals", SIGNED_IN_AS: "Signed in as", SERVER: "Server", VERSION: (version: string) => `v${version}` },
 };
