@@ -46,3 +46,4 @@ yarn-error.*
 
 # Session tooling logs
 tmp/
+.claude/

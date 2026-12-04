@@ -29,5 +29,10 @@
     "typecheck": "tsc --noEmit",
     "web-proxy": "node scripts/web-proxy.mjs"
   },
-  "private": true
+  "private": true,
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "None"
+    ]
+  }
 }
